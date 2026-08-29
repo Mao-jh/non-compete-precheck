@@ -1,0 +1,8 @@
+{
+  "non_compete_precheck": {
+    "price": 4.99,
+    "currency": "CNY",
+    "unit": "per_call",
+    "note": "必须与一站式开通服务工具登记的服务单价一致，不一致用户无法支付"
+  }
+}
